@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #222;
+}
+
+header {
+  background-color: #12355b;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #dbeafe;
+}
+
+.hero h2 {
+  font-size: 32px;
+  color: #12355b;
+}
+
+.form-section {
+  text-align: center;
+  padding: 30px;
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+  max-width: 90%;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #12355b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0b2540;
+}
+
+.services {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  justify-content: center;
+}
+
+.service {
+  background-color: white;
+  padding: 25px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.service:hover {
+  transform: translateY(-8px);
+  background-color: #eef6ff;
+}
+
+footer {
+  background-color: #12355b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .services {
+    flex-direction: column;
+    align-items: center;
+  }
+}
